@@ -1,0 +1,189 @@
+:root {
+    --bg-gradient: radial-gradient(circle, #fff5f6 0%, #f8d7da 100%);
+    --deep-red: #8a1a1d;
+    --passion-red: #a4161a;
+    --soft-rose: #e5989b;
+    --white: #ffffff;
+    --text-dark: #4a0e0e;
+}
+
+body {
+    background: var(--bg-gradient);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 60px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+}
+
+.logo {
+    font-weight: 600;
+    color: var(--deep-red);
+    letter-spacing: 2px;
+    line-height: 1;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin-left: 25px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.btn-contact-nav {
+    background: var(--deep-red);
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 2px;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    padding-bottom: 120px;
+}
+
+.hero-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 550px;
+}
+
+.hero-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-card {
+    background: var(--white);
+    width: 60%;
+    margin: -120px auto 0;
+    position: relative;
+    padding: 60px;
+    text-align: center;
+    border: 2px solid var(--soft-rose);
+    box-shadow: 0 20px 40px rgba(138, 26, 29, 0.15);
+    z-index: 10;
+}
+
+.hero-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-red);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.cursive {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--soft-rose);
+    margin-bottom: 30px;
+}
+
+/* Bar de navigation foncée */
+.collections-bar {
+    background: var(--deep-red);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+}
+
+.collections-bar a {
+    color: var(--soft-rose);
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+/* Section Collection */
+.collection-detail {
+    padding: 100px 10%;
+}
+
+.collection-container {
+    display: flex;
+    background: white;
+    border: 1px solid var(--soft-rose);
+    box-shadow: 15px 15px 0px var(--soft-rose); /* Effet de décalage graphique */
+}
+
+.collection-img { flex: 1; }
+.collection-img img { width: 100%; height: 100%; object-fit: cover; }
+
+.collection-text {
+    flex: 1;
+    padding: 60px;
+}
+
+.divider {
+    width: 50px;
+    height: 3px;
+    background: var(--passion-red);
+    margin: 20px 0;
+}
+
+.love-list {
+    list-style: none;
+    padding: 0;
+}
+
+.love-list li {
+    margin-bottom: 15px;
+    font-size: 0.85rem;
+}
+
+.love-list li::before {
+    content: "❤";
+    color: var(--passion-red);
+    margin-right: 10px;
+}
+
+.btn-passion {
+    display: inline-block;
+    background: var(--passion-red);
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.btn-passion:hover {
+    background: var(--deep-red);
+    transform: translateY(-3px);
+}
+
+/* Éléments de décoration (Cœurs/Fleurs simulés) */
+.deco {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.deco-left {
+    bottom: 50px;
+    left: 5%;
+    border-left: 2px solid var(--soft-rose);
+    border-bottom: 2px solid var(--soft-rose);
+}
+
+.deco-right {
+    top: 500px;
+    right: 5%;
+    background: radial-gradient(circle, var(--soft-rose) 20%, transparent 20%);
+    background-size: 20px 20px; /* Motif à pois romantiques */
+}
